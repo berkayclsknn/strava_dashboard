@@ -7,7 +7,7 @@ load_dotenv(override=True)
 client = Client()
 
 # Paste the fresh code from your incognito browser window here
-NEW_CODE = '548c12901ecf6c7176a966802c23d053d8f1ceb5'
+NEW_CODE = ''
 
 token_response = client.exchange_code_for_token(
     client_id=os.getenv('STRAVA_CLIENT_ID'),
