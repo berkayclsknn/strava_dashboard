@@ -2,8 +2,8 @@ import os
 from stravalib.client import Client
 
 # 1. Fill these in with your actual Strava settings
-CLIENT_ID = '237398'
-CLIENT_SECRET = '558a37e4b80b125a0c6e66d88baf38e734593351' 
+CLIENT_ID = ''
+CLIENT_SECRET = '' 
 
 client = Client()
 
